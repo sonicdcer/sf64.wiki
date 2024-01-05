@@ -147,7 +147,7 @@ extern f32 sSomeArray[3];
 - Use `sizeof` or `ARRAY_COUNT`/`ARRAY_COUNTU` where it makes sense, e.g. in loops that are using an array.
 - clang-format sometimes does weird things to array formatting. Experiment with and without a comma after the last element and see which looks better.
 
-## stack padding
+## Stack padding
 In general, pads should be `s32`, or `s16`/`s8` if required.
 
 ## Documentation and Comments

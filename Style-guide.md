@@ -131,8 +131,6 @@ Become familiar with the various defines and enums we have available. There are 
   - `CLAMP` and friends,
 - `MTXMODE` for many of the `sys_matrix` functions (yet to be created)
 
-Pre-C99, commas at the end of the last item in an enum will cause a compiler warning, so leave them off.
-
 ## Arrays
 
 - It's better to not hardcode array sizes (easier to mod), however, this only applies to data that's already imported, for example:
@@ -175,7 +173,7 @@ We use comments for:
   /*
    * File: fox_option.c
    * Overlay: ovl_menu
-   * Description: Option Menu System
+   * Description: Options Menu System
   */
 ```
 
